@@ -1,1 +1,14 @@
+_artifacts/
 .artifacts/
+
+# Editor metadata
+.vscode/
+
+# Flutter / Dart
+client/.dart_tool/
+client/build/
+
+# Python
+server/.venv/
+**/__pycache__/
+*.pyc

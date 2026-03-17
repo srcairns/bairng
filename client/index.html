@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bairng Client</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Bairng</h1>
+        <p>Bang! The Dice Game client</p>
+      </header>
+
+      <section class="panel">
+        <h2>Connection</h2>
+        <label>
+          Server URL
+          <input id="serverUrl" value="http://localhost:3001" />
+        </label>
+        <label>
+          Player name
+          <input id="playerName" placeholder="Enter your name" />
+        </label>
+        <button id="createAndJoin">Create User + Join Matchmaking</button>
+        <p id="connectionStatus">Disconnected</p>
+      </section>
+
+      <section class="panel">
+        <h2>Game</h2>
+        <div id="gameMeta">No game yet.</div>
+        <div id="players"></div>
+        <div id="turn"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Actions</h2>
+        <div id="actions"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Errors</h2>
+        <pre id="errors"></pre>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

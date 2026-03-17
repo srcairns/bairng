@@ -16,3 +16,6 @@ The client:
 - Shows available actions when it is the player’s turn
 - Requires explicit confirmation before sending actions to the server
 - Handles basic error states and reconnects gracefully
+
+
+My preference would be to have the client run in flutter/dart

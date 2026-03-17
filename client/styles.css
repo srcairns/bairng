@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #f0efe6 0%, #e7dcc8 100%);
+  color: #1f1f1f;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  display: grid;
+  gap: 16px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+.panel {
+  background: #fffdf6;
+  border: 1px solid #d2c8b5;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+label {
+  display: block;
+  margin: 8px 0;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #aca08b;
+}
+
+button {
+  border: 1px solid #4c3f2e;
+  background: #6f583c;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button + button {
+  margin-left: 8px;
+}
+
+.player {
+  border-bottom: 1px solid #e7dcc8;
+  padding: 6px 0;
+}
+
+.dice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.die {
+  border: 1px solid #aca08b;
+  border-radius: 6px;
+  padding: 6px;
+  background: #f3ecdf;
+}
+
+#errors {
+  white-space: pre-wrap;
+  color: #7f1d1d;
+}

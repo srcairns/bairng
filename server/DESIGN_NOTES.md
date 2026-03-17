@@ -13,3 +13,20 @@ The server exposes a REST API used by the client to:
 - receive updates when state changes.
 
 Game state is stored server-side
+
+The Server is a Python application (something like FAST API?)
+
+## Matchmaking
+
+- Config options:
+  - room or ongoing game limit: 10
+  - room player limit: 8
+  - room spectator limit: 20
+  - room toggle list:
+    - "Turnbased friendly", which will disable characters marked unfriendly for turn based play. (note to self, move this definition to the server, and expose to the frontend)
+- Players have the options to create rooms, to join games, or spectate ongoing games. These actions are conditional on respecting the respective configured limits.
+- In the room, the host player retains the ability to start the game. Once the game begins, the table disappears.
+- There will be some flags for the game the host can also toggle. These are listed in "room toggle list"
+- There will be a basic chat feature in the room, which players can use.
+- Players in each room can toggle themselves to spectate only, if this respects the room spectator limit.
+- Spectators can toggle themselves as players, if this respects the room player limit.
